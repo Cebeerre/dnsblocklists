@@ -2,9 +2,11 @@
 # Description: Blocks Google Gemini content (sourced from AdGuardTeam's HostlistsRegistry)
 # Homepage: https://github.com/Cebeerre/dnsblocklists
 # License: https://github.com/Cebeerre/dnsblocklists/blob/main/LICENSE
-# Version: 202608050151
+# Version: 202612011328
 # Original Source: https://github.com/AdguardTeam/HostlistsRegistry/tree/main
 # Syntax: Domains Wildcard - Blocky (v0.23 or newer)
-# Entries: 1
+# Entries: 3
 #
+*.gemini.google
 *.gemini.google.com
+*.secgemini.google
