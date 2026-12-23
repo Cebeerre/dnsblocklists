@@ -41,6 +41,7 @@ Automatically generated from AdGuard's HostlistsRegistry. Each list is already i
 | <img src="icons/dola.svg" width="20" height="20"/> | Dola | [dola_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/dola_asterisk.txt) |
 | <img src="icons/douban.svg" width="20" height="20"/> | Douban | [douban_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/douban_asterisk.txt) |
 | <img src="icons/dropbox.svg" width="20" height="20"/> | Dropbox | [dropbox_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/dropbox_asterisk.txt) |
+| <img src="icons/dzen.svg" width="20" height="20"/> | Dzen | [dzen_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/dzen_asterisk.txt) |
 | <img src="icons/ebay.svg" width="20" height="20"/> | eBay | [ebay_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/ebay_asterisk.txt) |
 | <img src="icons/electronic_arts.svg" width="20" height="20"/> | Electronic Arts | [electronic_arts_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/electronic_arts_asterisk.txt) |
 | <img src="icons/epic_games.svg" width="20" height="20"/> | Epic Games | [epic_games_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/epic_games_asterisk.txt) |
@@ -65,6 +66,7 @@ Automatically generated from AdGuard's HostlistsRegistry. Each list is already i
 | <img src="icons/iqiyi.svg" width="20" height="20"/> | iQIYI | [iqiyi_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/iqiyi_asterisk.txt) |
 | <img src="icons/kakaotalk.svg" width="20" height="20"/> | KakaoTalk | [kakaotalk_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/kakaotalk_asterisk.txt) |
 | <img src="icons/kik.svg" width="20" height="20"/> | Kik | [kik_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/kik_asterisk.txt) |
+| <img src="icons/kinopoisk.svg" width="20" height="20"/> | Kinopoisk | [kinopoisk_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/kinopoisk_asterisk.txt) |
 | <img src="icons/kook.svg" width="20" height="20"/> | KOOK | [kook_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/kook_asterisk.txt) |
 | <img src="icons/lazada.svg" width="20" height="20"/> | Lazada | [lazada_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/lazada_asterisk.txt) |
 | <img src="icons/leagueoflegends.svg" width="20" height="20"/> | League of Legends | [leagueoflegends_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/leagueoflegends_asterisk.txt) |
@@ -86,6 +88,7 @@ Automatically generated from AdGuard's HostlistsRegistry. Each list is already i
 | <img src="icons/nvidia.svg" width="20" height="20"/> | Nvidia | [nvidia_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/nvidia_asterisk.txt) |
 | <img src="icons/odysee.svg" width="20" height="20"/> | Odysee | [odysee_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/odysee_asterisk.txt) |
 | <img src="icons/ok.svg" width="20" height="20"/> | OK.ru | [ok_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/ok_asterisk.txt) |
+| <img src="icons/okko.svg" width="20" height="20"/> | Okko | [okko_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/okko_asterisk.txt) |
 | <img src="icons/olvid.svg" width="20" height="20"/> | Olvid | [olvid_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/olvid_asterisk.txt) |
 | <img src="icons/onlyfans.svg" width="20" height="20"/> | OnlyFans | [onlyfans_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/onlyfans_asterisk.txt) |
 | <img src="icons/origin.svg" width="20" height="20"/> | Origin | [origin_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/origin_asterisk.txt) |
@@ -107,6 +110,7 @@ Automatically generated from AdGuard's HostlistsRegistry. Each list is already i
 | <img src="icons/riot_games.svg" width="20" height="20"/> | Riot Games | [riot_games_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/riot_games_asterisk.txt) |
 | <img src="icons/roblox.svg" width="20" height="20"/> | Roblox | [roblox_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/roblox_asterisk.txt) |
 | <img src="icons/rockstar_games.svg" width="20" height="20"/> | Rockstar Games | [rockstar_games_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/rockstar_games_asterisk.txt) |
+| <img src="icons/rutube.svg" width="20" height="20"/> | Rutube | [rutube_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/rutube_asterisk.txt) |
 | <img src="icons/samsung_tv_plus.svg" width="20" height="20"/> | Samsung TV Plus | [samsung_tv_plus_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/samsung_tv_plus_asterisk.txt) |
 | <img src="icons/shein.svg" width="20" height="20"/> | Shein | [shein_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/shein_asterisk.txt) |
 | <img src="icons/shell_shockers.svg" width="20" height="20"/> | Shell Shockers | [shell_shockers_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/shell_shockers_asterisk.txt) |
@@ -131,6 +135,7 @@ Automatically generated from AdGuard's HostlistsRegistry. Each list is already i
 | <img src="icons/viber.svg" width="20" height="20"/> | Viber | [viber_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/viber_asterisk.txt) |
 | <img src="icons/vimeo.svg" width="20" height="20"/> | Vimeo | [vimeo_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/vimeo_asterisk.txt) |
 | <img src="icons/vivo_play.svg" width="20" height="20"/> | Vivo Play | [vivo_play_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/vivo_play_asterisk.txt) |
+| <img src="icons/vkvideo.svg" width="20" height="20"/> | VK Video | [vkvideo_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/vkvideo_asterisk.txt) |
 | <img src="icons/vk.svg" width="20" height="20"/> | VK.com | [vk_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/vk_asterisk.txt) |
 | <img src="icons/voot.svg" width="20" height="20"/> | Voot | [voot_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/voot_asterisk.txt) |
 | <img src="icons/wargaming.svg" width="20" height="20"/> | Wargaming | [wargaming_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/wargaming_asterisk.txt) |
