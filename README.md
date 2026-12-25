@@ -108,6 +108,7 @@ Each list is already in wildcard format for Blocky.
 | <img src="icons/grindr.svg" width="20" height="20"/> | Grindr | [grindr_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/grindr_asterisk.txt) |
 | <img src="icons/grok.svg" width="20" height="20"/> | Grok | [grok_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/grok_asterisk.txt) |
 | <img src="icons/hbomax.svg" width="20" height="20"/> | HBO Max | [hbomax_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/hbomax_asterisk.txt) |
+| <img src="icons/honey.svg" width="20" height="20"/> | Honey | [honey_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/honey_asterisk.txt) |
 | <img src="icons/hulu.svg" width="20" height="20"/> | Hulu | [hulu_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/hulu_asterisk.txt) |
 | <img src="icons/icloud_private_relay.svg" width="20" height="20"/> | iCloud Private Relay | [icloud_private_relay_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/icloud_private_relay_asterisk.txt) |
 | <img src="icons/iheartradio.svg" width="20" height="20"/> | iHeartRadio | [iheartradio_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/iheartradio_asterisk.txt) |
