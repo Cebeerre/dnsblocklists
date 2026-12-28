@@ -75,6 +75,7 @@ Each list is already in wildcard format for Blocky.
 | <img src="icons/box.svg" width="20" height="20"/> | Box | [box_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/box_asterisk.txt) |
 | <img src="icons/canais_globo.svg" width="20" height="20"/> | Canais Globo | [canais_globo_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/canais_globo_asterisk.txt) |
 | <img src="icons/chatgpt.svg" width="20" height="20"/> | ChatGPT | [chatgpt_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/chatgpt_asterisk.txt) |
+| <img src="icons/chess_com.svg" width="20" height="20"/> | Chess.com | [chess_com_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/chess_com_asterisk.txt) |
 | <img src="icons/claro.svg" width="20" height="20"/> | Claro | [claro_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/claro_asterisk.txt) |
 | <img src="icons/claude.svg" width="20" height="20"/> | Claude | [claude_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/claude_asterisk.txt) |
 | <img src="icons/cloudflare.svg" width="20" height="20"/> | Cloudflare | [cloudflare_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/cloudflare_asterisk.txt) |
@@ -122,6 +123,7 @@ Each list is already in wildcard format for Blocky.
 | <img src="icons/kook.svg" width="20" height="20"/> | KOOK | [kook_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/kook_asterisk.txt) |
 | <img src="icons/lazada.svg" width="20" height="20"/> | Lazada | [lazada_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/lazada_asterisk.txt) |
 | <img src="icons/leagueoflegends.svg" width="20" height="20"/> | League of Legends | [leagueoflegends_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/leagueoflegends_asterisk.txt) |
+| <img src="icons/lichess.svg" width="20" height="20"/> | Lichess | [lichess_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/lichess_asterisk.txt) |
 | <img src="icons/line.svg" width="20" height="20"/> | LINE | [line_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/line_asterisk.txt) |
 | <img src="icons/linkedin.svg" width="20" height="20"/> | LinkedIn | [linkedin_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/linkedin_asterisk.txt) |
 | <img src="icons/lionsgateplus.svg" width="20" height="20"/> | Lionsgate+ | [lionsgateplus_asterisk.txt](https://Cebeerre.github.io/dnsblocklists/webservices/lionsgateplus_asterisk.txt) |
